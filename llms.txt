@@ -14,6 +14,7 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 
 ## Latest articles
 
+- [Bitcoin trades near $59K amid record monthly ETF outflows](https://aitechwire.io/crypto/2026-11-30-bitcoin-trades-near-59k-amid-record-monthly-etf-outflows.html): This matters as month-end stabilization tests whether AI stock rebounds can support crypto recovery before Friday's jobs data. (2026-11-30)
 - [DeepMind Leads 2026 AI Model Odds at 78%](https://aitechwire.io/ai-tech/2026-11-29-deepmind-leads-2026-ai-model-odds-at-78.html): Polymarket and Kalshi traders assign Google DeepMind 78% chance of best AI model by end-2026, vs Anthropic at 17% and OpenAI at 3%. Shift reflects recent benchmark leadership and model releases. (2026-11-29)
 - [Malaysia to launch first spot Bitcoin ETF Dec 2](https://aitechwire.io/crypto/2026-11-28-malaysia-to-launch-first-spot-bitcoin-etf-dec-2.html): Bursa Malaysia set to list country's first spot BTC ETF on Dec 2, expanding regulated access. It matters as it follows global ETF momentum and could boost regional crypto adoption and flows. (2026-11-28)
 - [BTC ETFs See Record November Outflows](https://aitechwire.io/crypto/2026-11-27-btc-etfs-see-record-november-outflows.html): $5.39B net outflows in Nov after seven straight days, including $453M on Nov 25; ETH ETFs also pressured. Highlights persistent institutional selling despite price rebound, key for crypto flow analysi (2026-11-27)
@@ -73,7 +74,6 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 - [US jobs report looms with soft growth expected](https://aitechwire.io/finance/2026-10-02-us-jobs-report-looms-with-soft-growth-expected.html): Economists forecast +90k Sept jobs (vs +162k prior) and steady 4.1% unemployment; focus on wage growth amid sticky inflation above 2% Fed target. Markets price pause in Oct FOMC. (2026-10-02)
 - [Soft Inflation Data Lifts BTC Briefly Above $85K](https://aitechwire.io/crypto/2026-10-01-soft-inflation-data-lifts-btc-briefly-above-85k.html): Softer inflation pushed Bitcoin over $85,000 signaling demand. Ties into Fed rate path expectations for macro/crypto crossover. (2026-10-01)
 - [BTC Hits $85.5K on Soft Inflation Before Pullback](https://aitechwire.io/crypto/2026-10-01-btc-hits-855k-on-soft-inflation-before-pullback.html): Bitcoin surged above $85,500 after softer-than-expected US PCE data but retreated toward $84k as Treasury yields rose. Spot BTC ETFs saw continued inflows while ETH products saw outflows. (2026-10-01)
-- [Polymarket: 56.5% Odds on Sept Fed Hold](https://aitechwire.io/finance/2026-09-30-polymarket-565-odds-on-sept-fed-hold.html): Traders price no rate change as most likely outcome for September decision. Reflects split Fed signals and cautious macro outlook on rates. (2026-09-30)
 
 ## Elsewhere
 
