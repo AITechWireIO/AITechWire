@@ -14,6 +14,7 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 
 ## Latest articles
 
+- [T. Rowe Price Closes $880M Late-Stage Startup Fund With Anthropic and Databricks in Portfo](https://aitechwire.io/finance/2026-12-04-t-rowe-price-closes-880m-late-stage-startup-fund-with-anthro.html): T. Rowe Price closed its first dedicated late-stage private investment vehicle at approximately $880 million, targeting companies two to four years from an IPO or sale. Its concentrated portfolio incl (2026-12-04)
 - [Prediction Markets Shift on BTC Price](https://aitechwire.io/prediction-markets/2026-12-03-prediction-markets-shift-on-btc-price.html):  (2026-12-03)
 - [Bitcoin hovers near $60k as yields top 5%](https://aitechwire.io/crypto/2026-12-02-bitcoin-hovers-near-60k-as-yields-top-5.html): 10-year Treasury yield above 5% caps crypto upside. (2026-12-02)
 - [Fed Hike Odds Near 95%+ for Dec 9 Meeting](https://aitechwire.io/finance/2026-12-01-fed-hike-odds-near-95-for-dec-9-meeting.html): Traders price near-certain 25bp Fed rate hike on Dec 9 with small odds of 50bp move, per CME FedWatch. Focus shifts to Friday's jobs data and labor market resilience amid AI-driven inflation pressures (2026-12-01)
@@ -73,7 +74,6 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 - [Anthropic Launches Free Claude for Startups](https://aitechwire.io/ai-tech/2026-10-07-anthropic-launches-free-claude-for-startups.html): Anthropic expands program offering eligible startups a free year of Claude Team plus $1K API credits. It boosts AI adoption among early-stage firms amid fierce OpenAI competition. (2026-10-07)
 - [Anthropic, OpenAI, Google, Meta Drop New AI Models](https://aitechwire.io/ai-tech/2026-10-06-anthropic-openai-google-meta-drop-new-ai-models.html): Anthropic released Claude Fable/Mythos 5.1, followed by Gemini 3.8 Flash, Muse Spark 1.3, and OpenAI's GPT-6 Astra in a clustered update wave. Labs accelerate releases amid IPO prep and developer comp (2026-10-06)
 - [Bitcoin ETFs Pull $241M, Ether Sees Outflows](https://aitechwire.io/crypto/2026-10-05-bitcoin-etfs-pull-241m-ether-sees-outflows.html): US spot BTC ETFs recorded third straight week of $241M inflows; ETH ETFs flipped to $138M outflows. BTC holds above $86K as Uptober momentum builds. (2026-10-05)
-- [Nvidia Blackwell Powers OpenAI GPT-6 Astra Ultrafast](https://aitechwire.io/ai-tech/2026-10-04-nvidia-blackwell-powers-openai-gpt-6-astra-ultrafast.html): OpenAI's new GPT-6 mode runs on Nvidia Blackwell GPUs delivering up to 8x faster token generation for agents and coding. The launch underscores Nvidia's central role in frontier inference as demand sh (2026-10-04)
 
 ## Elsewhere
 
