@@ -1,5 +1,20 @@
 [
   {
+    "title": "OpenAI/Anthropic flag crypto flaws in unreleased models",
+    "url": "/ai-tech/2026-12-07-openaianthropic-flag-crypto-flaws-in-unreleased-models.html",
+    "section": "AI & Tech",
+    "date": "2026-12-07",
+    "excerpt": "Labs jointly stated researchers found math weaknesses in internet crypto during testing; no immediate public threat or NIST impact, but accelerating own PQC migrations to H1 2027. NSA warnings and pau",
+    "tags": [
+      "AI",
+      "Anthropic",
+      "OpenAI"
+    ],
+    "key_voices": [
+      "@vitalikbuterin"
+    ]
+  },
+  {
     "title": "OpenAI/Anthropic Disclose AI Crypto Weaknesses",
     "url": "/ai-tech/2026-12-06-openaianthropic-disclose-ai-crypto-weaknesses.html",
     "section": "AI & Tech",
