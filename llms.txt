@@ -14,6 +14,7 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 
 ## Latest articles
 
+- [Bitcoin Rebounds Above $48K on ETF Inflows](https://aitechwire.io/crypto/2026-12-09-bitcoin-rebounds-above-48k-on-etf-inflows.html): BTC holds ~$48K after sharp weekly drop on quantum encryption fears; spot ETFs see $418M inflows Dec 8. Institutions buying dip while retail panics over AI crypto threats. (2026-12-09)
 - [Coinbase Prediction Markets Gaining Traction on Platform](https://aitechwire.io/prediction-markets/2026-12-08-coinbase-prediction-markets-gaining-traction-on-platform.html): Signals growing institutional interest in event contracts amid crypto volatility. (2026-12-08)
 - [OpenAI/Anthropic flag crypto flaws in unreleased models](https://aitechwire.io/ai-tech/2026-12-07-openaianthropic-flag-crypto-flaws-in-unreleased-models.html): Labs jointly stated researchers found math weaknesses in internet crypto during testing; no immediate public threat or NIST impact, but accelerating own PQC migrations to H1 2027. NSA warnings and pau (2026-12-07)
 - [OpenAI/Anthropic Disclose AI Crypto Weaknesses](https://aitechwire.io/ai-tech/2026-12-06-openaianthropic-disclose-ai-crypto-weaknesses.html): Unreleased models at both firms independently found math weaknesses in internet encryption; companies accelerate post-quantum migration to H1 2027 but stress no immediate public threat. News triggered (2026-12-06)
@@ -73,7 +74,6 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 - [Banks Report Earnings Amid High Yields](https://aitechwire.io/finance/2026-10-13-banks-report-earnings-amid-high-yields.html): AI inflation warnings add uncertainty to Fed path and bank outlooks. (2026-10-13)
 - [South Korea Bank Launches BTC-Backed Loans](https://aitechwire.io/crypto/2026-10-12-south-korea-bank-launches-btc-backed-loans.html): Jeonbuk Bank offers won loans collateralized by Bitcoin held in custody. Marks deeper integration of crypto into traditional banking. (2026-10-12)
 - [NVIDIA favored at 84% as largest company end-2026 on markets](https://aitechwire.io/ai-tech/2026-10-10-nvidia-favored-at-84-as-largest-company-end-2026-on-markets.html): Prediction markets price NVIDIA as top company by Dec 2026 at 84% odds amid AI capex boom. Reflects ongoing investor bets on AI leaders vs peers. (2026-10-10)
-- [Claude Haiku 5.5 Ships at $0.10/M Input Tokens](https://aitechwire.io/ai-tech/2026-10-09-claude-haiku-55-ships-at-010m-input-tokens.html): Anthropic released cheaper, faster Haiku 5.5 on Oct 7-8 with aggressive pricing 75-90% below prior version. Accelerates agentic and cost-sensitive workloads across platforms. (2026-10-09)
 
 ## Elsewhere
 
