@@ -14,6 +14,7 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 
 ## Latest articles
 
+- [Fed Hikes 25bps, Signals More in 2027](https://aitechwire.io/finance/2026-12-10-fed-hikes-25bps-signals-more-in-2027.html): FOMC raised rates to 4.00-4.25% unanimously with hawkish dot plot projecting additional hikes; markets await CPI as Nasdaq futures slide. Impacts borrowing costs and risk assets across finance and cry (2026-12-10)
 - [Bitcoin Rebounds Above $48K on ETF Inflows](https://aitechwire.io/crypto/2026-12-09-bitcoin-rebounds-above-48k-on-etf-inflows.html): BTC holds ~$48K after sharp weekly drop on quantum encryption fears; spot ETFs see $418M inflows Dec 8. Institutions buying dip while retail panics over AI crypto threats. (2026-12-09)
 - [Coinbase Prediction Markets Gaining Traction on Platform](https://aitechwire.io/prediction-markets/2026-12-08-coinbase-prediction-markets-gaining-traction-on-platform.html): Signals growing institutional interest in event contracts amid crypto volatility. (2026-12-08)
 - [OpenAI/Anthropic flag crypto flaws in unreleased models](https://aitechwire.io/ai-tech/2026-12-07-openaianthropic-flag-crypto-flaws-in-unreleased-models.html): Labs jointly stated researchers found math weaknesses in internet crypto during testing; no immediate public threat or NIST impact, but accelerating own PQC migrations to H1 2027. NSA warnings and pau (2026-12-07)
@@ -73,7 +74,6 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 - [US CPI Release Drives Market Volatility](https://aitechwire.io/finance/2026-10-14-us-cpi-release-drives-market-volatility.html): September inflation data lands today at 12:30 UTC, first major macro test after chip-stock rout spilled into crypto. Light leverage books mean any surprise could spark sharp moves in BTC and equities. (2026-10-14)
 - [Banks Report Earnings Amid High Yields](https://aitechwire.io/finance/2026-10-13-banks-report-earnings-amid-high-yields.html): AI inflation warnings add uncertainty to Fed path and bank outlooks. (2026-10-13)
 - [South Korea Bank Launches BTC-Backed Loans](https://aitechwire.io/crypto/2026-10-12-south-korea-bank-launches-btc-backed-loans.html): Jeonbuk Bank offers won loans collateralized by Bitcoin held in custody. Marks deeper integration of crypto into traditional banking. (2026-10-12)
-- [NVIDIA favored at 84% as largest company end-2026 on markets](https://aitechwire.io/ai-tech/2026-10-10-nvidia-favored-at-84-as-largest-company-end-2026-on-markets.html): Prediction markets price NVIDIA as top company by Dec 2026 at 84% odds amid AI capex boom. Reflects ongoing investor bets on AI leaders vs peers. (2026-10-10)
 
 ## Elsewhere
 
