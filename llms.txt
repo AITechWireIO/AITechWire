@@ -14,6 +14,7 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 
 ## Latest articles
 
+- [Tokenization Deals Advance: Cboe-Ondo, Lloyds](https://aitechwire.io/crypto/2026-12-11-tokenization-deals-advance-cboe-ondo-lloyds.html): Cboe partnered with Ondo for tokenized stocks/ETFs access; Lloyds launched blockchain wallet for tokenized deposits. Moves highlight growing institutional on-chain finance amid volatility. (2026-12-11)
 - [Fed Hikes 25bps, Signals More in 2027](https://aitechwire.io/finance/2026-12-10-fed-hikes-25bps-signals-more-in-2027.html): FOMC raised rates to 4.00-4.25% unanimously with hawkish dot plot projecting additional hikes; markets await CPI as Nasdaq futures slide. Impacts borrowing costs and risk assets across finance and cry (2026-12-10)
 - [Bitcoin Rebounds Above $48K on ETF Inflows](https://aitechwire.io/crypto/2026-12-09-bitcoin-rebounds-above-48k-on-etf-inflows.html): BTC holds ~$48K after sharp weekly drop on quantum encryption fears; spot ETFs see $418M inflows Dec 8. Institutions buying dip while retail panics over AI crypto threats. (2026-12-09)
 - [Coinbase Prediction Markets Gaining Traction on Platform](https://aitechwire.io/prediction-markets/2026-12-08-coinbase-prediction-markets-gaining-traction-on-platform.html): Signals growing institutional interest in event contracts amid crypto volatility. (2026-12-08)
@@ -73,7 +74,6 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 - [Bitcoin holds near $81,200 as Korean market rout and stagflation fears hit risk assets](https://aitechwire.io/crypto/2026-10-15-bitcoin-holds-near-81200-as-korean-market-rout-and-stagflati.html): Bitcoin dropped to just above $80,000 before recovering to around $81,200, down roughly 0.5%, as South Korea's Kospi plunged 8% and triggered circuit breakers, while copper futures, Nasdaq futures, an (2026-10-15)
 - [US CPI Release Drives Market Volatility](https://aitechwire.io/finance/2026-10-14-us-cpi-release-drives-market-volatility.html): September inflation data lands today at 12:30 UTC, first major macro test after chip-stock rout spilled into crypto. Light leverage books mean any surprise could spark sharp moves in BTC and equities. (2026-10-14)
 - [Banks Report Earnings Amid High Yields](https://aitechwire.io/finance/2026-10-13-banks-report-earnings-amid-high-yields.html): AI inflation warnings add uncertainty to Fed path and bank outlooks. (2026-10-13)
-- [South Korea Bank Launches BTC-Backed Loans](https://aitechwire.io/crypto/2026-10-12-south-korea-bank-launches-btc-backed-loans.html): Jeonbuk Bank offers won loans collateralized by Bitcoin held in custody. Marks deeper integration of crypto into traditional banking. (2026-10-12)
 
 ## Elsewhere
 
