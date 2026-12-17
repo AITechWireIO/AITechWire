@@ -14,6 +14,7 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 
 ## Latest articles
 
+- [Polymarket Odds Shift on Best AI Model and CEO Tenure](https://aitechwire.io/prediction-markets/2026-12-17-polymarket-odds-shift-on-best-ai-model-and-ceo-tenure.html):  (2026-12-17)
 - [US Stock Futures Rise on AI Bounce Despite Hawkish PPI](https://aitechwire.io/finance/2026-12-16-us-stock-futures-rise-on-ai-bounce-despite-hawkish-ppi.html): Nasdaq futures +1%, S&P +0.6% as AI names rebound; core PPI rose 0.4% MoM beating expectations, fueling bets on Fed rate hikes into 2027. Bitcoin weakness contrasts equity optimism. (2026-12-16)
 - [Polymarket prices AI bubble burst at 78% by mid-2027](https://aitechwire.io/prediction-markets/2026-12-14-polymarket-prices-ai-bubble-burst-at-78-by-mid-2027.html): Traders on Polymarket have pushed odds of an AI bubble bursting by June 30, 2027 to 78%, up sharply this week, with Anthropic valuation and OpenAI IPO markets active. AI infrastructure doubts accelera (2026-12-14)
 - [OpenAI Drops GPT-6.3 Astra with Persistent Agent Mode](https://aitechwire.io/ai-tech/2026-12-13-openai-drops-gpt-63-astra-with-persistent-agent-mode.html): New model enables longer autonomous workflows, complex coding and math proofs including Riemann hypothesis attempts. Accelerates AI agent economy and crypto integration as preferred AI currency per Co (2026-12-13)
@@ -73,7 +74,6 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 - [Markets Price October Fed Rate Hike Odds at 15.5%, Hold at 84.5%](https://aitechwire.io/finance/2026-10-20-markets-price-october-fed-rate-hike-odds-at-155-hold-at-845.html): Sticky inflation and recent data keep December hike nearly fully priced in. (2026-10-20)
 - [The Case for AERO Now: 63% Below Its High, One Day Before the Aero Launch](https://aitechwire.io/crypto/2026-10-20-the-case-for-aero-now-63-below-its-high-one-day-before-the-a.html): Aerodrome and Velodrome relaunch as Aero tomorrow with 100% of exchange revenue to stakers, while AERO trades 63% below its high. Why now is the moment. (2026-10-20)
 - [JPMorgan expands JPM Coin to Ethereum](https://aitechwire.io/crypto/2026-10-19-jpmorgan-expands-jpm-coin-to-ethereum.html): JPM Coin deposit token now available on Ethereum for institutional clients, advancing tokenized deposits. Today it signals TradFi deepening into public blockchains, boosting stablecoin and RWA narrati (2026-10-19)
-- [Crypto ETF Outflows Accelerate on Rate Fears](https://aitechwire.io/crypto/2026-10-17-crypto-etf-outflows-accelerate-on-rate-fears.html): Signals cooling institutional flows despite prior accumulation. (2026-10-17)
 
 ## Elsewhere
 
