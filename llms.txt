@@ -14,6 +14,7 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 
 ## Latest articles
 
+- [Prediction markets see shifts on Fed rates, crypto](https://aitechwire.io/prediction-markets/2026-12-22-prediction-markets-see-shifts-on-fed-rates-crypto.html): Sports and niche markets dominated volume but macro/crypto contracts showed notable 24h changes. (2026-12-22)
 - [Base Tops All Chains in 24h DEX Volume at $949M](https://aitechwire.io/crypto/2026-12-21-base-tops-all-chains-in-24h-dex-volume-at-949m.html): Base recorded the highest DEX volume across chains today per DefiLlama and Jesse Pollak, surpassing Ethereum and Solana. This highlights Base's growing dominance in on-chain trading and tokenized asse (2026-12-21)
 - [Bitcoin ETFs See $902M Weekly Outflows](https://aitechwire.io/crypto/2026-12-20-bitcoin-etfs-see-902m-weekly-outflows.html):  (2026-12-20)
 - [BTC ETFs End 6-Day Outflow Streak with +$12.55M Inflow](https://aitechwire.io/crypto/2026-12-19-btc-etfs-end-6-day-outflow-streak-with-1255m-inflow.html): Weekly BTC still net negative but institutional buying persists vs on-chain retreat. (2026-12-19)
@@ -73,7 +74,6 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 - [BTC ETFs see $636M outflow Oct 22, Oct net mixed](https://aitechwire.io/crypto/2026-10-25-btc-etfs-see-636m-outflow-oct-22-oct-net-mixed.html): Volatility highlights sensitivity to macro signals ahead of Fed meeting. (2026-10-25)
 - [Oil at 6-Month High Adds Macro Headwind for Risk Assets](https://aitechwire.io/finance/2026-10-24-oil-at-6-month-high-adds-macro-headwind-for-risk-assets.html): Fed officials cite inflation risks from AI boom and energy. (2026-10-24)
 - [ETH Staking Hits 44M as Crypto ETFs See Mixed Flows](https://aitechwire.io/crypto/2026-10-23-eth-staking-hits-44m-as-crypto-etfs-see-mixed-flows.html): On-chain activity contrasts with institutional selling pressure. (2026-10-23)
-- [Bitcoin ETFs Pull $528M Inflows, $1B+ in 3 Days](https://aitechwire.io/crypto/2026-10-22-bitcoin-etfs-pull-528m-inflows-1b-in-3-days.html): U.S. spot Bitcoin ETFs recorded $528M net inflows on Oct 21, led by BlackRock's IBIT ($235M) and Fidelity's FBTC ($213M), reversing prior outflows and pushing three-day total over $1B. (2026-10-22)
 
 ## Elsewhere
 
