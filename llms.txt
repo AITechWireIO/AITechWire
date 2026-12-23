@@ -14,6 +14,7 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 
 ## Latest articles
 
+- [BlackRock ETH ETF gains $101M as BTC ETF loses $119.8M](https://aitechwire.io/crypto/2026-12-23-blackrock-eth-etf-gains-101m-as-btc-etf-loses-1198m.html): US spot Ethereum ETFs recorded net inflows of ~$119M over three days, their longest positive streak since September, while Bitcoin ETFs saw $216M+ outflows. This divergence highlights institutional ro (2026-12-23)
 - [Prediction markets see shifts on Fed rates, crypto](https://aitechwire.io/prediction-markets/2026-12-22-prediction-markets-see-shifts-on-fed-rates-crypto.html): Sports and niche markets dominated volume but macro/crypto contracts showed notable 24h changes. (2026-12-22)
 - [Base Tops All Chains in 24h DEX Volume at $949M](https://aitechwire.io/crypto/2026-12-21-base-tops-all-chains-in-24h-dex-volume-at-949m.html): Base recorded the highest DEX volume across chains today per DefiLlama and Jesse Pollak, surpassing Ethereum and Solana. This highlights Base's growing dominance in on-chain trading and tokenized asse (2026-12-21)
 - [Bitcoin ETFs See $902M Weekly Outflows](https://aitechwire.io/crypto/2026-12-20-bitcoin-etfs-see-902m-weekly-outflows.html):  (2026-12-20)
@@ -73,7 +74,6 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 - [Lyn Alden Bullish on Brazilian Stocks Long-Term](https://aitechwire.io/finance/2026-10-26-lyn-alden-bullish-on-brazilian-stocks-long-term.html): Lyn Alden noted buying Brazilian equities lower under Bolsonaro and remaining constructive through Lula. Highlights macro views on emerging markets resilient to political shifts. (2026-10-26)
 - [BTC ETFs see $636M outflow Oct 22, Oct net mixed](https://aitechwire.io/crypto/2026-10-25-btc-etfs-see-636m-outflow-oct-22-oct-net-mixed.html): Volatility highlights sensitivity to macro signals ahead of Fed meeting. (2026-10-25)
 - [Oil at 6-Month High Adds Macro Headwind for Risk Assets](https://aitechwire.io/finance/2026-10-24-oil-at-6-month-high-adds-macro-headwind-for-risk-assets.html): Fed officials cite inflation risks from AI boom and energy. (2026-10-24)
-- [ETH Staking Hits 44M as Crypto ETFs See Mixed Flows](https://aitechwire.io/crypto/2026-10-23-eth-staking-hits-44m-as-crypto-etfs-see-mixed-flows.html): On-chain activity contrasts with institutional selling pressure. (2026-10-23)
 
 ## Elsewhere
 
