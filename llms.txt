@@ -14,6 +14,7 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 
 ## Latest articles
 
+- [Stablecoin supply at $264B with USDT contraction](https://aitechwire.io/crypto/2026-12-27-stablecoin-supply-at-264b-with-usdt-contraction.html): Total dollar stablecoins ~$264B; USDT down $281M weekly while USDC and others stable/slightly up. Reflects shifting institutional preferences amid ETF and DeFi dynamics. (2026-12-27)
 - [Ether ETFs See Second Straight Week of Inflows](https://aitechwire.io/crypto/2026-12-26-ether-etfs-see-second-straight-week-of-inflows.html): Spot Ether ETFs recorded $16.8M net inflows this week after an 11-week outflow streak, contrasting with Bitcoin's mixed flows. Data points to potential stabilization in ETH demand amid broader crypto  (2026-12-26)
 - [Ethereum Staking Queue Hits 1.6M ETH, Supply at Record High](https://aitechwire.io/crypto/2026-12-25-ethereum-staking-queue-hits-16m-eth-supply-at-record-high.html): 1.6M ETH (~$2.34B) queued to exit staking, expected to clear by mid-January; circulating supply rose nearly 1M ETH this year as fee burns lag issuance. Highlights L2 scaling needs on Base/Ethereum. (2026-12-25)
 - [Bitcoin Rebounds Toward $48K on ETF Inflows](https://aitechwire.io/crypto/2026-12-24-bitcoin-rebounds-toward-48k-on-etf-inflows.html):  (2026-12-24)
@@ -73,7 +74,6 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 - [Bitcoin drops toward key support after Fed dissent and weak tech earnings](https://aitechwire.io/crypto/2026-10-30-bitcoin-drops-toward-key-support-after-fed-dissent-and-weak-.html): Macro friction meets institutional infrastructure push. (2026-10-30)
 - [Phantom Integrates Kalshi Prediction Markets for US Users](https://aitechwire.io/prediction-markets/2026-10-29-phantom-integrates-kalshi-prediction-markets-for-us-users.html): Phantom wallet rolled out Kalshi-powered markets including 15-min Bitcoin contracts, sports, and politics to all eligible US users on Oct 29. Expands on-chain access to regulated event trading. (2026-10-29)
 - [Fed Holds Rates Today, Eyes December Hike](https://aitechwire.io/finance/2026-10-28-fed-holds-rates-today-eyes-december-hike.html): Impacts markets, crypto, and borrowing costs globally today. (2026-10-28)
-- [Ripple wins final OCC approval for national trust bank](https://aitechwire.io/crypto/2026-10-27-ripple-wins-final-occ-approval-for-national-trust-bank.html): Ripple's RNTB receives final OCC charter approval, enabling RLUSD under federal oversight after conditional OK in 2025. Completes major regulatory milestone for stablecoin and banking push. (2026-10-27)
 
 ## Elsewhere
 
