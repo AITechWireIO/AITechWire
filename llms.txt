@@ -14,6 +14,7 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 
 ## Latest articles
 
+- [Aave Adjusts LINK Deposits, Expands wBTC Capacity](https://aitechwire.io/crypto/2026-12-30-aave-adjusts-link-deposits-expands-wbtc-capacity.html): Aave lowered LINK deposit cap on Ethereum V3 to 6.8M amid high utilization; increased capacity for Coinbase wrapped Bitcoin. Reflects ongoing DeFi protocol tweaks for risk management. (2026-12-30)
 - [Vitalik: Privacy Essential for Money's Unstoppability](https://aitechwire.io/crypto/2026-12-29-vitalik-privacy-essential-for-moneys-unstoppability.html): Vitalik Buterin emphasized that without privacy, money faces the same speech restrictions post-use, tying into Ethereum/Base DeFi needs amid AI-driven KYC challenges. This reinforces calls for private (2026-12-29)
 - [Bitcoin ETFs Post $282M Christmas Eve Inflow](https://aitechwire.io/crypto/2026-12-28-bitcoin-etfs-post-282m-christmas-eve-inflow.html): US spot Bitcoin ETFs recorded $281.7M net inflows on Dec 24, flipping the holiday-shortened week to +$7.4M after prior outflows. This signals tentative institutional rebound amid $1.7B December net re (2026-12-28)
 - [Stablecoin supply at $264B with USDT contraction](https://aitechwire.io/crypto/2026-12-27-stablecoin-supply-at-264b-with-usdt-contraction.html): Total dollar stablecoins ~$264B; USDT down $281M weekly while USDC and others stable/slightly up. Reflects shifting institutional preferences amid ETF and DeFi dynamics. (2026-12-27)
@@ -73,7 +74,6 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 - [BTC ETF Flows Rebound After Friday Outflows](https://aitechwire.io/crypto/2026-11-02-btc-etf-flows-rebound-after-friday-outflows.html): ETH ETFs extended inflows streak despite weekly net outflows. (2026-11-02)
 - [ETH/BTC rises 0.79% as Ethereum outperforms Bitcoin](https://aitechwire.io/crypto/2026-11-01-ethbtc-rises-079-as-ethereum-outperforms-bitcoin.html): ETH/BTC climbed to 0.02921 with ETH at $2,273 (+1.28%) vs BTC at $77,816 (+0.51%). Crypto market cap hit $2.705T amid relative strength in altcoins. (2026-11-01)
 - [Prediction Markets Hit Record October Volumes](https://aitechwire.io/prediction-markets/2026-10-31-prediction-markets-hit-record-october-volumes.html): Kalshi and Polymarket set all-time monthly volume records with Kalshi at $65B+ MTD. Driven by sports, elections, and macro events with open interest at highs. (2026-10-31)
-- [Bitcoin drops toward key support after Fed dissent and weak tech earnings](https://aitechwire.io/crypto/2026-10-30-bitcoin-drops-toward-key-support-after-fed-dissent-and-weak-.html): Macro friction meets institutional infrastructure push. (2026-10-30)
 
 ## Elsewhere
 
