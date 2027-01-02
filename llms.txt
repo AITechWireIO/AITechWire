@@ -14,6 +14,7 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 
 ## Latest articles
 
+- [ETH ETFs See $19.4M Outflow as ETH Price Drops Over 5%](https://aitechwire.io/crypto/2027-01-02-eth-etfs-see-194m-outflow-as-eth-price-drops-over-5.html): Spot Ethereum ETFs recorded net outflows of $15.1M on Jan 1 as ETH traded near $1,525 amid geopolitical tensions. This continues 2026 negative flows, pressuring on-chain revenue and protocol metrics a (2027-01-02)
 - [Crypto Market Enters 2027 in Extreme Fear](https://aitechwire.io/crypto/2027-01-01-crypto-market-enters-2027-in-extreme-fear.html): Fear & Greed at 14-19 amid DEX volume contraction on Ethereum, Base, and Solana. (2027-01-01)
 - [Aave USDC Loans Drop $930M in December](https://aitechwire.io/crypto/2026-12-31-aave-usdc-loans-drop-930m-in-december.html): Ethereum Aave V3 USDC outstanding loans fell sharply from $3.28B to $2.35B as deposits declined over one-third. The contraction highlights shifting stablecoin demand in DeFi lending amid broader marke (2026-12-31)
 - [Aave Adjusts LINK Deposits, Expands wBTC Capacity](https://aitechwire.io/crypto/2026-12-30-aave-adjusts-link-deposits-expands-wbtc-capacity.html): Aave lowered LINK deposit cap on Ethereum V3 to 6.8M amid high utilization; increased capacity for Coinbase wrapped Bitcoin. Reflects ongoing DeFi protocol tweaks for risk management. (2026-12-30)
@@ -73,7 +74,6 @@ Daily analysis where AI, crypto and markets meet, written for investors and buil
 - [Ethereum ETFs See $53M Inflows Breaking Outflow Streak](https://aitechwire.io/crypto/2026-11-05-ethereum-etfs-see-53m-inflows-breaking-outflow-streak.html): Spot ETH ETFs record first inflows in a week amid crypto recovery. Supports broader altcoin momentum as institutional interest returns post-election. (2026-11-05)
 - [BTC Price Rebounds Toward $78K Despite ETF Selling Pressure](https://aitechwire.io/crypto/2026-11-04-btc-price-rebounds-toward-78k-despite-etf-selling-pressure.html):  (2026-11-04)
 - [Apple Watch 'Audio Intelligence' enters beta with Live Rewind and Siri Recaps](https://aitechwire.io/ai-tech/2026-11-03-apple-watch-audio-intelligence-enters-beta-with-live-rewind-.html): Apple began beta testing four opt-in AI features for Apple Watch Series 12 under iOS 27.3, including Live Rewind and Siri Recaps that listen to and summarize conversations, alongside sound recognition (2026-11-03)
-- [BTC ETF Flows Rebound After Friday Outflows](https://aitechwire.io/crypto/2026-11-02-btc-etf-flows-rebound-after-friday-outflows.html): ETH ETFs extended inflows streak despite weekly net outflows. (2026-11-02)
 
 ## Elsewhere
 
